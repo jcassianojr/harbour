@@ -97,3 +97,5 @@ https://github.com/BadaSystem/harbour-doc
 CACHERDD  
 https://github.com/harbour-addons/cacherdd  
 
+XLSCLASS
+https://github.com/digikv/xlsx
